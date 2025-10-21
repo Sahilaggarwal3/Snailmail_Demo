@@ -12,5 +12,5 @@ This repository is created to demonstrate **best practices for uploading code** 
 git clone https://github.com/your-username/snailmail-demo.git
 git checkout -b feature/update-readme
 git add .
-git commit -m "Updated README with project objectives"
+git commit -m "Updated README"
 git push origin feature/update-readme
